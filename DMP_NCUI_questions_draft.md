@@ -69,8 +69,8 @@
     - [ ] **Already available:** Provide the link to your archived entry with the assigned PID/DOI/SWHID.
     [ Text Box ]
     - [ ] **Planned (Data/General):** The target repository (e.g. Zenodo) will automatically assign a DOI upon publication.
-    - [ ] **Planned (Software Code via Zenodo):** We will use the Zenodo/GitHub integration to automatically archive releases and generate DOIs.
-      > hint: [[Zenodo/GitHub integration](https://help.zenodo.org/docs/github/)]
+    - [ ] **Planned (Software Code via Zenodo):** We will use the Zenodo/GitHub/GitLab integration to automatically archive releases and generate DOIs.
+      > hint: [[Zenodo/GitHub/GitLab integration](https://help.zenodo.org/docs/vcs/)]
     - [ ] **Planned (Software Code via Archive):** We will use the Software Heritage to archive the code repository and acquire a SWHID.
       > hint: [[How to archive reference code](https://www.softwareheritage.org/how-to-archive-reference-code/) + elegant solution: [Software Heritage Save Action](https://github.com/sdruskat/swh-save-action)]
     - [ ] **Planned (Other):** State your workflow for acquiring a PID.
